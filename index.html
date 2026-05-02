@@ -1,0 +1,1539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Remedies Final Exam Podcast</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#f7f5f0;--bg2:#ffffff;--text:#1c1a16;--text2:#5a5750;--text3:#8a8780;
+  --border:#e0dcd0;--border2:#ccc8bc;
+  --l-bg:#EBF4FC;--l-color:#0C447C;--l-border:#B5D4F4;
+  --r-bg:#E3F3EC;--r-color:#085041;--r-border:#9FE1CB;
+  --e-bg:#EEEDFE;--e-color:#3C3489;--e-border:#AFA9EC;
+  --d-bg:#FAECE7;--d-color:#712B13;--d-border:#F0997B;
+  --w-bg:#FAEEDA;--w-color:#633806;--w-border:#FAC775;
+  --ok-bg:#EAF3DE;--ok-color:#27500A;--ok-border:#C0DD97;
+  --n-bg:#F1EFE8;--n-color:#444441;--n-border:#D3D1C7;
+}
+body{font-family:Georgia,'Times New Roman',serif;background:var(--bg);color:var(--text);line-height:1.7;font-size:16px}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif}
+
+/* HEADER */
+.site-header{background:#0f0e0c;color:#f0ece0;padding:48px 24px 40px;text-align:center;border-bottom:3px solid #c8a050}
+.header-eyebrow{font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:#c8a050;margin-bottom:12px}
+.site-header h1{font-size:clamp(22px,5vw,38px);font-weight:normal;letter-spacing:-.01em;margin-bottom:8px}
+.site-header .subtitle{font-size:15px;color:#a8a49a;margin-bottom:24px;font-style:italic}
+.header-tags{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.header-tag{padding:4px 12px;border:1px solid #3a3830;border-radius:20px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:12px;color:#c8c0b0}
+
+/* SEQUENCE BAR */
+.sequence-bar{background:#1a1814;border-bottom:1px solid #2e2c28;padding:12px 24px;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}
+.seq-label{font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#7a7670;margin-right:4px}
+.seq-step{padding:5px 14px;border-radius:4px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:13px;font-weight:600}
+.seq-l{background:#0C447C;color:#B5D4F4}.seq-r{background:#085041;color:#9FE1CB}
+.seq-e{background:#3C3489;color:#CECBF6}.seq-d{background:#712B13;color:#F5C4B3}
+.seq-arrow{color:#4a4840;font-size:16px}
+
+/* CONTENT */
+.content{max-width:900px;margin:0 auto;padding:0 16px 80px}
+
+/* QUICK INDEX */
+.quick-index{background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:24px;margin:32px 0}
+.quick-index h3{font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text3);margin-bottom:16px}
+.index-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px}
+.index-link{display:flex;align-items:center;gap:8px;padding:7px 10px;border-radius:5px;text-decoration:none;color:var(--text);font-size:13px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;transition:background .12s}
+.index-link:hover{background:var(--bg)}
+.index-num{font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:11px;font-weight:700;padding:2px 6px;border-radius:3px;min-width:28px;text-align:center}
+.in-l{background:var(--l-bg);color:var(--l-color)}.in-r{background:var(--r-bg);color:var(--r-color)}
+.in-e{background:var(--e-bg);color:var(--e-color)}.in-d{background:var(--d-bg);color:var(--d-color)}
+.in-w{background:var(--w-bg);color:var(--w-color)}
+
+/* EPISODE */
+.episode{margin:48px 0}
+.episode-header{border-bottom:2px solid var(--text);padding-bottom:16px;margin-bottom:32px}
+.ep-number{font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--text3);margin-bottom:6px}
+.ep-title{font-size:clamp(18px,4vw,26px);font-weight:normal;margin-bottom:8px}
+.ep-subtitle{font-size:14px;color:var(--text2);font-style:italic;margin-bottom:12px}
+.ep-tags{display:flex;gap:6px;flex-wrap:wrap}
+.ep-tag{padding:3px 10px;border-radius:3px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:12px}
+
+/* FACTS BOX */
+.facts-box{background:#1a1814;color:#d8d4cc;border-radius:6px;padding:20px 24px;margin-bottom:28px;font-style:italic;line-height:1.75}
+.facts-label{font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#c8a050;font-style:normal;margin-bottom:10px}
+
+/* QUESTION */
+.question{margin-bottom:40px;scroll-margin-top:20px}
+.q-header{display:flex;align-items:flex-start;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+.q-number{font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text3);padding-top:5px;white-space:nowrap}
+.q-framework{display:flex;gap:4px}
+.fw-tab{width:28px;height:28px;border-radius:4px;display:flex;align-items:center;justify-content:center;font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:13px;font-weight:700;opacity:.25}
+.fw-tab.active{opacity:1}
+.fw-l{background:var(--l-bg);color:var(--l-color)}.fw-r{background:var(--r-bg);color:var(--r-color)}
+.fw-e{background:var(--e-bg);color:var(--e-color)}.fw-d{background:var(--d-bg);color:var(--d-color)}
+.q-title{font-size:17px;font-weight:normal;flex:1;min-width:200px}
+
+/* ANALYSIS ITEM (ACCORDION) */
+.analysis-item{border:1px solid var(--border);border-radius:6px;margin-bottom:8px;overflow:hidden;background:var(--bg2)}
+.item-trigger{display:flex;align-items:center;gap:10px;padding:13px 16px;cursor:pointer;user-select:none;transition:background .1s}
+.item-trigger:hover{background:var(--bg)}
+.item-trigger.open{border-bottom:1px solid var(--border)}
+.fw-badge{padding:3px 10px;border-radius:3px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:12px;font-weight:600;white-space:nowrap}
+.fw-badge.l{background:var(--l-bg);color:var(--l-color);border:1px solid var(--l-border)}
+.fw-badge.r{background:var(--r-bg);color:var(--r-color);border:1px solid var(--r-border)}
+.fw-badge.e{background:var(--e-bg);color:var(--e-color);border:1px solid var(--e-border)}
+.fw-badge.d{background:var(--d-bg);color:var(--d-color);border:1px solid var(--d-border)}
+.fw-badge.w{background:var(--w-bg);color:var(--w-color);border:1px solid var(--w-border)}
+.fw-badge.ok{background:var(--ok-bg);color:var(--ok-color);border:1px solid var(--ok-border)}
+.fw-badge.n{background:var(--n-bg);color:var(--n-color);border:1px solid var(--n-border)}
+.item-code{font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:12px;color:var(--text3)}
+.item-name{font-size:14px;flex:1;font-family:-apple-system,BlinkMacSystemFont,sans-serif}
+.chevron{font-size:11px;color:var(--text3);transition:transform .2s;margin-left:auto}
+.item-trigger.open .chevron{transform:rotate(180deg)}
+.item-body{display:none;padding:20px}
+.item-body.open{display:block}
+
+/* VERDICT */
+.verdict{display:inline-block;padding:4px 12px;border-radius:3px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin-top:12px}
+.vd-l{background:var(--l-bg);color:var(--l-color)}.vd-r{background:var(--r-bg);color:var(--r-color)}
+.vd-e{background:var(--e-bg);color:var(--e-color)}.vd-d{background:var(--d-bg);color:var(--d-color)}
+.vd-ok{background:var(--ok-bg);color:var(--ok-color)}.vd-warn{background:var(--w-bg);color:var(--w-color)}
+
+/* RULE SECTION */
+.rule-section{border:1px solid var(--border);border-radius:6px;margin:14px 0;overflow:hidden}
+.rule-section-header{background:var(--bg);padding:10px 14px;display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--border)}
+.rs-code{font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:12px;font-weight:700;color:var(--text2)}
+.rs-title{font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:13px;font-weight:600;flex:1}
+.rule-section-body{padding:14px 16px;font-size:14px;line-height:1.75}
+
+/* ELEMENT LIST */
+.element-list{list-style:none;margin:10px 0}
+.element-list li{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--border);font-size:14px;align-items:flex-start}
+.element-list li:last-child{border-bottom:none}
+.el-num{font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:12px;font-weight:700;color:var(--e-color);min-width:24px;padding-top:2px}
+.el-check{font-size:14px;min-width:20px}
+
+/* TABLE */
+table{width:100%;border-collapse:collapse;font-size:13.5px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;margin:12px 0}
+th{background:var(--bg);padding:8px 12px;text-align:left;border:1px solid var(--border);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--text2)}
+td{padding:9px 12px;border:1px solid var(--border);vertical-align:top;font-size:13.5px}
+tr:last-child td{background:var(--bg)}
+
+/* TRAP */
+.trap{border-left:3px solid var(--w-color);background:var(--w-bg);border-radius:0 5px 5px 0;padding:12px 14px;margin:14px 0}
+.trap-label{font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--w-color);margin-bottom:5px}
+.trap p{font-size:13.5px;color:var(--text)}
+
+/* NOTE */
+.note{border-left:3px solid var(--border2);background:var(--bg);padding:10px 14px;margin:12px 0;border-radius:0 5px 5px 0;font-size:13.5px;color:var(--text2)}
+
+/* DOORWAY */
+.doorway{border:2px dashed var(--e-color);border-radius:6px;padding:16px 18px;margin:16px 0}
+.doorway-label{font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--e-color);margin-bottom:8px}
+
+/* APPLICATION */
+.application{background:var(--bg);border-left:3px solid var(--border2);padding:12px 14px;margin:12px 0;font-size:14px;line-height:1.75;border-radius:0 4px 4px 0}
+.app-label{font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--text3);margin-bottom:6px}
+
+/* FINAL RULING */
+.final-ruling{background:#0f0e0c;color:#f0ece0;border-radius:6px;padding:20px 24px;margin-top:16px;font-family:-apple-system,BlinkMacSystemFont,sans-serif}
+.fr-label{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#c8a050;margin-bottom:8px}
+.fr-text{font-size:14px;line-height:1.65;color:#d8d4cc}
+.fr-badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.fr-badge{padding:4px 10px;border-radius:3px;font-size:11px;font-weight:600;letter-spacing:.04em;font-family:-apple-system,BlinkMacSystemFont,sans-serif}
+
+/* SEP */
+.sep{border:none;border-top:1px solid var(--border);margin:16px 0}
+
+/* RULE INDEX */
+.rule-index{border-top:2px solid var(--text);padding-top:40px;margin-top:60px}
+.rule-index h2{font-size:22px;font-weight:normal;margin-bottom:8px}
+.rule-index .ri-sub{color:var(--text3);font-size:14px;font-style:italic;margin-bottom:28px}
+.rule-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1px;background:var(--border);border:1px solid var(--border);border-radius:6px;overflow:hidden}
+.rule-card{background:var(--bg2);padding:16px;transition:background .1s}
+.rule-card:hover{background:var(--bg)}
+.rc-label{font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+.rc-title{font-size:14px;font-weight:700;margin-bottom:6px;font-family:-apple-system,BlinkMacSystemFont,sans-serif}
+.rc-body{font-size:13px;color:var(--text2);line-height:1.6}
+
+p{margin-bottom:10px}
+p:last-child{margin-bottom:0}
+strong{font-weight:700}
+em{font-style:italic}
+
+@media(max-width:600px){
+  .site-header{padding:32px 16px 28px}
+  .content{padding:0 12px 60px}
+  .item-trigger{padding:11px 12px}
+  .q-title{font-size:15px}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-eyebrow">▶ Remedies Final Exam Podcast</div>
+  <h1>Three Hypos. Full Remedies Analysis.</h1>
+  <p class="subtitle">LAW-RADIO Sequence · Contract · Tort · Equity · Contempt</p>
+  <div class="header-tags">
+    <span class="header-tag">Legal Damages First</span>
+    <span class="header-tag">Restitution Second</span>
+    <span class="header-tag">Equity Third</span>
+    <span class="header-tag">Defenses Last</span>
+    <span class="header-tag">Equitable Doorway Always</span>
+  </div>
+</header>
+
+<div class="sequence-bar">
+  <span class="seq-label">LAW-RADIO:</span>
+  <span class="seq-step seq-l">Legal</span>
+  <span class="seq-arrow">→</span>
+  <span class="seq-step seq-r">Restitution</span>
+  <span class="seq-arrow">→</span>
+  <span class="seq-step seq-e">Equity (doorway first)</span>
+  <span class="seq-arrow">→</span>
+  <span class="seq-step seq-d">Equitable Defenses</span>
+</div>
+
+<div class="content">
+
+<div class="quick-index">
+  <h3>Quick Index</h3>
+  <div class="index-grid">
+    <a class="index-link" href="#q1"><span class="index-num in-l">L1</span>Expectation / Reliance Damages</a>
+    <a class="index-link" href="#q2"><span class="index-num in-r">R1</span>Restitution — Deposit Return</a>
+    <a class="index-link" href="#q3"><span class="index-num in-e">E1</span>Specific Performance — Land</a>
+    <a class="index-link" href="#q4"><span class="index-num in-d">D1</span>Equitable Defenses — Farm Sale</a>
+    <a class="index-link" href="#q5"><span class="index-num in-l">L2</span>Nuisance — Legal Damages + EPAFMR</a>
+    <a class="index-link" href="#q6"><span class="index-num in-e">E2</span>Permanent Injunction + Scope</a>
+    <a class="index-link" href="#q7"><span class="index-num in-w">CT</span>Contempt + Collateral Bar Rule</a>
+    <a class="index-link" href="#q8"><span class="index-num in-l">L3</span>Fraud Tort Damages + Punitive</a>
+    <a class="index-link" href="#q9"><span class="index-num in-e">E3</span>Rescission — Fraudulent Misrep</a>
+    <a class="index-link" href="#q10"><span class="index-num in-e">E4</span>Reformation — Unilateral Mistake</a>
+    <a class="index-link" href="#q11"><span class="index-num in-e">E5</span>Constructive Trust — Tracing</a>
+    <a class="index-link" href="#q12"><span class="index-num in-e">E6</span>Declaratory Judgment — Actual Controversy</a>
+    <a class="index-link" href="#q13"><span class="index-num in-e">E7</span>DJ — No Advisory Opinion; Preclusive Effect</a>
+    <a class="index-link" href="#q14"><span class="index-num in-l">L4</span>Collateral Source Rule + Subrogation</a>
+    <a class="index-link" href="#q15"><span class="index-num in-l">L5</span>Loss of Enjoyment (Standalone Drill)</a>
+    <a class="index-link" href="#q16"><span class="index-num in-r">R2</span>Disgorgement of Profits — Shelby Mustang</a>
+    <a class="index-link" href="#q17"><span class="index-num in-e">E8</span>SP + Constructive Trust — Collector Had Notice</a>
+    <a class="index-link" href="#rules"><span class="index-num in-d">★</span>Master Rule Index</a>
+  </div>
+</div>
+
+<!-- ==========================
+     EPISODE 1: CONTRACT / FARM
+     ========================== -->
+<section class="episode" id="ep1">
+  <div class="episode-header">
+    <div class="ep-number">Episode 01 · Contract · Land Sale</div>
+    <h2 class="ep-title">Seller v. Buyer — The Farm Refusal</h2>
+    <p class="ep-subtitle">Specific Performance · Expectation Damages · Equitable Defenses</p>
+    <div class="ep-tags">
+      <span class="ep-tag fw-badge l">Contract</span>
+      <span class="ep-tag fw-badge e">Specific Performance</span>
+      <span class="ep-tag fw-badge n">Land = Unique</span>
+    </div>
+  </div>
+
+  <div class="facts-box">
+    <div class="facts-label">The Facts</div>
+    Seller contracts to sell Blackacre — a 40-acre family farm — to Buyer for $400,000. Buyer secures financing, pays a $40,000 deposit, and spends $8,000 on surveys and inspections. Before closing, land values spike. Seller refuses to convey and tells Buyer to "just find another farm." Buyer wants this specific parcel, not money.
+  </div>
+
+  <!-- Q1 -->
+  <div class="question" id="q1">
+    <div class="q-header">
+      <div class="q-number">Question 01</div>
+      <div class="q-framework">
+        <div class="fw-tab fw-l active">L</div>
+        <div class="fw-tab fw-r">R</div>
+        <div class="fw-tab fw-e">E</div>
+        <div class="fw-tab fw-d">D</div>
+      </div>
+      <div class="q-title">What legal damages can Buyer recover?</div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge l">Legal</span>
+        <span class="item-code">Default Measure</span>
+        <span class="item-name">Expectation Damages</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <div class="rule-section">
+          <div class="rule-section-header"><span class="rs-code">Rule</span><span class="rs-title">Expectation — Defined</span></div>
+          <div class="rule-section-body">Expectation damages put the non-breaching party in the position they would have occupied had the contract been fully performed. Formula: <strong>Loss in Value + Consequential + Incidental − Costs Avoided − Loss Avoided.</strong> Subject to causation, foreseeability, certainty, and mitigation.</div>
+        </div>
+        <div class="application">
+          <div class="app-label">Application</div>
+          Buyer contracted for Blackacre at $400,000. If market value at breach exceeded $400,000 — Seller's own conduct confirms it — Buyer's expectation loss is the differential. Causation is direct. Foreseeability is inherent in a land contract. Certainty is established by market comparables. Mitigation requires seeking a substitute, but land's uniqueness limits that obligation.
+        </div>
+        <div class="trap">
+          <div class="trap-label">⚠ Exam Trap</div>
+          <p>Do not conflate expectation with reliance. Expectation is forward-looking (where would Buyer be if the deal closed?). Reliance is backward-looking (where was Buyer before the contract?). You cannot double-recover both for the same loss.</p>
+        </div>
+        <div class="verdict vd-l">Expectation Damages Available — Market Value Minus Contract Price</div>
+      </div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge l">Legal</span>
+        <span class="item-code">Alternative Measure</span>
+        <span class="item-name">Reliance Damages — $8,000 Surveys &amp; Inspection</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <div class="rule-section">
+          <div class="rule-section-header"><span class="rs-code">Rule</span><span class="rs-title">Reliance — Restore to Pre-Contract Position</span></div>
+          <div class="rule-section-body">Reliance damages restore plaintiff to the position they would have occupied had the contract never been made. Measure: out-of-pocket expenditures made in reasonable reliance on the contract.</div>
+        </div>
+        <div class="application">
+          <div class="app-label">Application</div>
+          Buyer expended $8,000 on surveys and inspections in direct reliance on the anticipated closing. These are foreseeable, causally linked, and proven with certainty by receipts. The $40,000 deposit is addressed under restitution.
+        </div>
+        <div class="verdict vd-l">Reliance Damages — $8,000 Recoverable</div>
+      </div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge w">Limits</span>
+        <span class="item-code">EPAFMR</span>
+        <span class="item-name">Four Limitations on All Legal Damages</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <p>All legal damages must satisfy these four limits. <strong>On the exam, analyze that the limits exist and are satisfied — you do not calculate a final number.</strong></p>
+        <table>
+          <tr><th>Limit</th><th>Rule</th><th>Application</th></tr>
+          <tr><td><strong>Causation</strong></td><td>D's breach was actual and proximate cause of harm</td><td>Seller's refusal directly caused Buyer's loss. ✓</td></tr>
+          <tr><td><strong>Foreseeability</strong></td><td>Damages within contemplation of parties at formation (Hadley)</td><td>Market value differential and reliance costs are foreseeable in a land contract. ✓</td></tr>
+          <tr><td><strong>Certainty</strong></td><td>Proven with reasonable certainty — not speculative</td><td>Market comparables + receipts establish both measures. ✓</td></tr>
+          <tr><td><strong>Mitigation</strong></td><td>P must take reasonable steps to minimize loss</td><td>Buyer may need to seek substitute land, but uniqueness limits this obligation. ✓ (limited)</td></tr>
+        </table>
+        <div class="trap">
+          <div class="trap-label">⚠ EPAFMR — Tort Damages Checklist (lock this in)</div>
+          <p>In <strong>tort</strong> fact patterns, use EPAFMR inside the four limits for personal injury damages: <strong>E</strong>xtent of injury · <strong>P</strong>rominence of injury · <strong>A</strong>ge of plaintiff · <strong>F</strong>uture medical expenses · <strong>M</strong>edical prognosis/restrictions · <strong>R</strong>estrictions on life activities. These factors feed into causation, foreseeability, and certainty. Do not list EPAFMR as a separate heading — deploy it to ground your analysis in provable fact.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="final-ruling">
+      <div class="fr-label">Legal Remedies — Conclusion</div>
+      <div class="fr-text">Buyer's legal damages: (1) expectation — market value minus $400,000; (2) reliance — $8,000 in wasted surveys; (3) restitution of the $40,000 deposit (below). Cannot double-recover expectation and reliance for the same loss. Legal damages are inadequate to give Buyer this specific parcel — the equitable analysis follows.</div>
+      <div class="fr-badges">
+        <span class="fr-badge" style="background:#0C447C;color:#B5D4F4;">Expectation: MV − $400K</span>
+        <span class="fr-badge" style="background:#185FA5;color:#E6F1FB;">Reliance: $8,000</span>
+        <span class="fr-badge" style="background:#3C3489;color:#CECBF6;">→ Equity Doorway Opens</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q2 -->
+  <div class="question" id="q2">
+    <div class="q-header">
+      <div class="q-number">Question 02</div>
+      <div class="q-framework">
+        <div class="fw-tab fw-l">L</div>
+        <div class="fw-tab fw-r active">R</div>
+        <div class="fw-tab fw-e">E</div>
+        <div class="fw-tab fw-d">D</div>
+      </div>
+      <div class="q-title">Is restitution available for the $40,000 deposit?</div>
+    </div>
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge r">Restitution</span>
+        <span class="item-code">Unjust Enrichment</span>
+        <span class="item-name">Return of $40,000 Deposit</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <div class="rule-section">
+          <div class="rule-section-header"><span class="rs-code">Rule</span><span class="rs-title">Restitution — Three Questions</span></div>
+          <div class="rule-section-body">Ask: (1) Did defendant receive a benefit? (2) Was retention unjust? (3) Measure: value to defendant, cost to plaintiff, or market value.</div>
+        </div>
+        <div class="application">
+          <div class="app-label">Application</div>
+          Seller received $40,000 from Buyer. Seller then breached. Retention of the deposit after Seller's own breach is unjust enrichment — Seller received cash without rendering the promised counterperformance. If specific performance is granted, the deposit is credited against the purchase price. If equity fails, return of the deposit is an independent restitution claim that survives regardless.
+        </div>
+        <div class="verdict vd-r">Restitution — $40,000 Deposit: Unjust Enrichment; Return Required</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q3 -->
+  <div class="question" id="q3">
+    <div class="q-header">
+      <div class="q-number">Question 03</div>
+      <div class="q-framework">
+        <div class="fw-tab fw-l">L</div>
+        <div class="fw-tab fw-r">R</div>
+        <div class="fw-tab fw-e active">E</div>
+        <div class="fw-tab fw-d">D</div>
+      </div>
+      <div class="q-title">Can Buyer obtain specific performance of the farm sale?</div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge e">Doorway</span>
+        <span class="item-code">Required First</span>
+        <span class="item-name">Equitable Doorway — Land Is Unique</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <div class="doorway">
+          <div class="doorway-label">Write This Before Every Equitable Remedy</div>
+          <p>Equity requires that the legal remedy be inadequate — not complete, prompt, certain, and efficient. If legal damages can fully compensate plaintiff, equity is unavailable. The doorway opens when the subject is unique, the harm is recurring, or damages cannot substitute for the specific performance plaintiff needs.</p>
+        </div>
+        <div class="application">
+          <div class="app-label">Application</div>
+          Legal damages are inadequate because land is treated as unique per se in equity. No two parcels are identical. Money cannot replicate the specific 40-acre farm Buyer contracted for. Seller's own refusal to sell at the prior price confirms enhanced value. Equitable doorway is open.
+        </div>
+        <div class="verdict vd-e">Equitable Doorway Open — Land Is Unique; Legal Remedy Inadequate</div>
+      </div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge e">Equity</span>
+        <span class="item-code">6 Elements</span>
+        <span class="item-name">Specific Performance — Element-by-Element</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <ul class="element-list">
+          <li><span class="el-num">①</span><div><strong>Valid contract with definite and certain terms.</strong> Land sale for Blackacre at $400,000. Parcel, price, and parties are identified. <span class="verdict vd-ok" style="display:inline;padding:2px 7px;font-size:11px;">✓</span></div></li>
+          <li><span class="el-num">②</span><div><strong>Inadequate legal remedy.</strong> Land is unique per se. Money cannot replace this specific parcel. <span class="verdict vd-ok" style="display:inline;padding:2px 7px;font-size:11px;">✓</span></div></li>
+          <li><span class="el-num">③</span><div><strong>Feasible enforcement.</strong> Court orders deed execution — a single act, no supervision problems. <span class="verdict vd-ok" style="display:inline;padding:2px 7px;font-size:11px;">✓</span></div></li>
+          <li><span class="el-num">④</span><div><strong>Mutuality of performance.</strong> Court conditions conveyance on Buyer tendering remaining $360,000 simultaneously. <span class="verdict vd-ok" style="display:inline;padding:2px 7px;font-size:11px;">✓</span></div></li>
+          <li><span class="el-num">⑤</span><div><strong>Conditions satisfied.</strong> Buyer secured financing, paid deposit, completed surveys — ready, willing, and able to close. <span class="verdict vd-ok" style="display:inline;padding:2px 7px;font-size:11px;">✓</span></div></li>
+          <li><span class="el-num">⑥</span><div><strong>No equitable defenses.</strong> Seller's only argument is a better offer elsewhere — not a defense. Analyzed in Q4. <span class="verdict vd-ok" style="display:inline;padding:2px 7px;font-size:11px;">✓</span></div></li>
+        </ul>
+        <div class="trap">
+          <div class="trap-label">⚠ Exam Trap — Personal Services Distinction</div>
+          <p>Specific performance is denied for personal service contracts (supervision problems + involuntary servitude). This is a land sale — a single act of title conveyance, not an ongoing personal relationship. Never conflate these on the exam.</p>
+        </div>
+        <div class="verdict vd-e">All Six Elements Satisfied — Specific Performance Should Be Granted</div>
+      </div>
+    </div>
+
+    <div class="final-ruling">
+      <div class="fr-label">Specific Performance — Final Ruling</div>
+      <div class="fr-text">Buyer is entitled to a court order directing Seller to convey Blackacre upon tender of $360,000 (contract price minus $40,000 deposit). All six elements are satisfied. Seller's economic motivation — a higher competing offer — is not an equitable defense. Seller accepted the risk of market fluctuation when contracting.</div>
+      <div class="fr-badges">
+        <span class="fr-badge" style="background:#3C3489;color:#CECBF6;">Specific Performance GRANTED</span>
+        <span class="fr-badge" style="background:#0C447C;color:#B5D4F4;">Deposit Credited: Tender $360K at Closing</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q4 -->
+  <div class="question" id="q4">
+    <div class="q-header">
+      <div class="q-number">Question 04</div>
+      <div class="q-framework">
+        <div class="fw-tab fw-l">L</div>
+        <div class="fw-tab fw-r">R</div>
+        <div class="fw-tab fw-e">E</div>
+        <div class="fw-tab fw-d active">D</div>
+      </div>
+      <div class="q-title">What equitable defenses does Seller raise?</div>
+    </div>
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge d">Defenses</span>
+        <span class="item-code">All Five</span>
+        <span class="item-name">Equitable Defenses — Farm Sale</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <table>
+          <tr><th>Defense</th><th>Rule</th><th>Result</th></tr>
+          <tr><td><strong>Laches</strong></td><td>Unreasonable delay + prejudice to defendant</td><td>No delay — Seller just refused. <strong>FAILS.</strong></td></tr>
+          <tr><td><strong>Unclean hands</strong></td><td>Plaintiff misconduct related to equity sought</td><td>No Buyer misconduct. <strong>FAILS.</strong></td></tr>
+          <tr><td><strong>Undue hardship</strong></td><td>Enforcement would be grossly oppressive to defendant</td><td>Seller's argument is economic opportunity cost, not hardship. Hardship from one's own contractual obligations is not a defense. <strong>FAILS.</strong></td></tr>
+          <tr><td><strong>Inadequate consideration</strong></td><td>Price grossly inadequate at time of formation</td><td>Adequacy evaluated at formation, not at time of suit. $400K was presumably market value. <strong>FAILS.</strong></td></tr>
+          <tr><td><strong>Fraud / Mistake</strong></td><td>Contract induced by fraud or fundamental mistake</td><td>No facts supporting fraud or mistake by Buyer. <strong>FAILS.</strong></td></tr>
+        </table>
+        <div class="note"><strong>Critical Rule:</strong> Equitable defenses deny equitable relief — not legal liability. Even if Seller succeeded on a defense (none succeed here), Buyer would still recover legal damages and the deposit. The defenses target specific performance, not the underlying contract breach.</div>
+        <div class="verdict vd-d">All Equitable Defenses Fail — No Bar to Specific Performance</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================
+     EPISODE 2: NUISANCE + CONTEMPT
+     ========================== -->
+<section class="episode" id="ep2">
+  <div class="episode-header">
+    <div class="ep-number">Episode 02 · Tort · Nuisance + Existing Court Order</div>
+    <h2 class="ep-title">Neighbor v. Factory — Smoke, Orders, and Contempt</h2>
+    <p class="ep-subtitle">Permanent Injunction · Scope · Civil Contempt · Criminal Contempt · Collateral Bar Rule</p>
+    <div class="ep-tags">
+      <span class="ep-tag fw-badge l">Tort</span>
+      <span class="ep-tag fw-badge e">Permanent Injunction</span>
+      <span class="ep-tag fw-badge w">Contempt</span>
+      <span class="ep-tag fw-badge n">Collateral Bar Rule</span>
+    </div>
+  </div>
+
+  <div class="facts-box">
+    <div class="facts-label">The Facts</div>
+    Factory releases toxic chemical fumes onto Neighbor's property every night for two years, damaging the garden, causing health symptoms, and making the back yard unusable. Six months ago, Neighbor obtained a court order requiring Factory to install filtration equipment by a specific date and to cease all emissions exceeding a defined level. Factory installed nothing. Emissions continue. Factory states: <em>"We'll fight the order on appeal — we think it was wrong."</em> Neighbor returns to court.
+  </div>
+
+  <!-- Q5 -->
+  <div class="question" id="q5">
+    <div class="q-header">
+      <div class="q-number">Question 05</div>
+      <div class="q-framework">
+        <div class="fw-tab fw-l active">L</div>
+        <div class="fw-tab fw-r">R</div>
+        <div class="fw-tab fw-e">E</div>
+        <div class="fw-tab fw-d">D</div>
+      </div>
+      <div class="q-title">What legal damages does Neighbor recover for two years of harm?</div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge l">Legal</span>
+        <span class="item-code">Tort Damages</span>
+        <span class="item-name">Compensatory + Loss of Enjoyment + Punitive — EPAFMR Analysis</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <div class="rule-section">
+          <div class="rule-section-header"><span class="rs-code">Rule</span><span class="rs-title">Tort Damages Checklist</span></div>
+          <div class="rule-section-body">
+            <p><strong>Compensatory (General):</strong> Pain and suffering; emotional distress; loss of enjoyment of life; loss of consortium (independent spouse claim if applicable).</p>
+            <p><strong>Compensatory (Special):</strong> Medical bills; lost wages; property damage; rehabilitation/remediation costs.</p>
+            <p><strong>Loss of enjoyment:</strong> Plaintiff's own diminished capacity to engage in specific life activities — gardening, outdoor recreation, use of back yard. <em>Separate line item from pain and suffering. Analyze its existence — do not calculate an amount.</em></p>
+            <p><strong>Nominal:</strong> Available when right violated but no measurable harm proven. Not applicable here — harm is extensive.</p>
+            <p><strong>Punitive:</strong> Requires malice, oppression, or fraud. Not available in pure contract absent independent tort.</p>
+          </div>
+        </div>
+        <div class="application">
+          <div class="app-label">Application with EPAFMR Inside the Four Limits</div>
+          <p><strong>Special damages:</strong> Property damage (garden destruction, diminution in property value). Medical bills for two years of health symptoms. Both proven with certainty — receipts and appraisals.</p>
+          <p><strong>Loss of enjoyment:</strong> Neighbor cannot use the back yard for outdoor activities. This is a distinct general damages category. The fact that Neighbor could not garden, host family, or enjoy outdoor space for two years grounds the certainty requirement.</p>
+          <p><strong>EPAFMR applied to four limits:</strong> Extent (two years of nightly exposure, documented health impacts); Prominence (ongoing, not isolated); Age (relevant to future medical monitoring period and future damages); Future medical (toxic exposure may require ongoing health monitoring — not speculative where documented symptoms exist); Medical restrictions (documented health symptoms ground certainty; outdoor activity restrictions ground loss of enjoyment). Each EPAFMR factor satisfies or supports causation, foreseeability, or certainty.</p>
+          <p><strong>Punitive damages:</strong> Factory's knowing, ongoing refusal to comply with a court order plus two years of deliberate toxic emissions constitutes oppressive conduct. Punitive damages are available in tort where defendant acts with conscious disregard for plaintiff's rights.</p>
+        </div>
+        <div class="trap">
+          <div class="trap-label">⚠ Exam Trap — Loss of Enjoyment vs. Pain and Suffering</div>
+          <p><strong>Pain and suffering</strong> = plaintiff's physical and emotional distress from the injury itself. <strong>Loss of enjoyment of life</strong> = plaintiff's diminished capacity to engage in specific life activities (gardening, running with children, outdoor use of property). Both are recoverable general damages. Both are <em>distinct line items</em>. If a fact pattern shows plaintiff cannot use their property or engage in specific activities, that is loss of enjoyment — analyze it separately.</p>
+        </div>
+        <div class="verdict vd-l">Legal Damages: Property Damage + Medical + Loss of Enjoyment + Punitive (Oppression)</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q6 -->
+  <div class="question" id="q6">
+    <div class="q-header">
+      <div class="q-number">Question 06</div>
+      <div class="q-framework">
+        <div class="fw-tab fw-l">L</div>
+        <div class="fw-tab fw-r">R</div>
+        <div class="fw-tab fw-e active">E</div>
+        <div class="fw-tab fw-d">D</div>
+      </div>
+      <div class="q-title">Can Neighbor obtain a permanent injunction against Factory?</div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge e">Doorway</span>
+        <span class="item-code">Equitable Prerequisite</span>
+        <span class="item-name">Equitable Doorway — Recurring Harm / Multiplicity of Suits</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <div class="doorway">
+          <div class="doorway-label">Write This Before Every Equitable Remedy</div>
+          <p>Legal damages are inadequate when harm is continuing and would require a multiplicity of suits. Each night of toxic emissions creates a new injury. Neighbor cannot be required to file a new lawsuit every night. Additionally, ongoing toxic exposure constitutes irreparable harm — money after the fact does not prevent the harm from occurring.</p>
+        </div>
+        <div class="verdict vd-e">Equitable Doorway Open — Recurring Harm + Irreparable Health and Property Consequences</div>
+      </div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge e">Equity</span>
+        <span class="item-code">5 Elements + Scope</span>
+        <span class="item-name">Permanent Injunction — Elements + Drafting Rules</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <ul class="element-list">
+          <li><span class="el-num">①</span><div><strong>Inadequate legal remedy.</strong> Recurring nightly emissions require recurring lawsuits absent an injunction. Legal damages address the past; only an injunction prevents future harm. ✓</div></li>
+          <li><span class="el-num">②</span><div><strong>Protectable property / legal interest.</strong> Neighbor has a recognized property right in use and enjoyment of land. Nuisance law protects exactly this interest. ✓</div></li>
+          <li><span class="el-num">③</span><div><strong>Feasible enforcement.</strong> Court sets a specific emissions cap and requires installation of defined equipment. Standards are measurable and testable. ✓</div></li>
+          <li><span class="el-num">④</span><div><strong>Balance of hardships.</strong> Factory's compliance costs vs. Neighbor's daily health and property invasion. Hardship caused by defendant's own wrongdoing does not defeat the injunction. ✓</div></li>
+          <li><span class="el-num">⑤</span><div><strong>No equitable defenses.</strong> Neighbor acted promptly. No unclean hands. No hardship attributable to Neighbor. ✓</div></li>
+        </ul>
+        <hr class="sep">
+        <div class="rule-section">
+          <div class="rule-section-header"><span class="rs-code">Scope</span><span class="rs-title">Injunction Drafting Rules — Non-Negotiable</span></div>
+          <div class="rule-section-body">
+            <p><strong>Must be clear and precise</strong> — Factory must know exactly what is prohibited.</p>
+            <p><strong>Must be tailored to the wrong</strong> — not overbroad.</p>
+            <p><strong>Must specify conduct, not merely parrot the legal standard:</strong></p>
+            <p>✓ Correct: "Factory shall install [specified] filtration equipment by [date] and shall not emit [defined compounds] in concentrations exceeding [defined PPM] on any day."</p>
+            <p>✗ Incorrect: "Factory shall obey environmental law." / "Factory shall cease being a nuisance." — Per se defective.</p>
+          </div>
+        </div>
+        <div class="trap">
+          <div class="trap-label">⚠ Exam Trap — "Obey the Law" Injunctions Are Defective</div>
+          <p>An injunction that merely orders a party to "comply with the law" or "stop committing nuisance" is defective on its face. Scope must describe specific conduct, specific prohibitions, or specific affirmative steps. Heavily tested. Always include a scope analysis when an injunction is at issue.</p>
+        </div>
+        <div class="verdict vd-e">Permanent Injunction — All Five Elements Satisfied; Must Be Clear, Precise, and Tailored</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q7 -->
+  <div class="question" id="q7">
+    <div class="q-header">
+      <div class="q-number">Question 07</div>
+      <div class="q-framework">
+        <div class="fw-tab fw-l">L</div>
+        <div class="fw-tab fw-r">R</div>
+        <div class="fw-tab fw-e">E</div>
+        <div class="fw-tab fw-d active">D</div>
+      </div>
+      <div class="q-title">Factory violated the court order. What contempt analysis applies?</div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge w">Threshold</span>
+        <span class="item-code">5 Questions</span>
+        <span class="item-name">Contempt Threshold — Before Civil or Criminal Analysis</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <ul class="element-list">
+          <li><span class="el-check">✓</span><div><strong>Valid court order?</strong> Yes — issued by a court with jurisdiction over the nuisance action.</div></li>
+          <li><span class="el-check">✓</span><div><strong>Court had jurisdiction?</strong> Yes — the action is properly before the court.</div></li>
+          <li><span class="el-check">✓</span><div><strong>Defendant had notice?</strong> Yes — Factory is actively discussing the order and planning an appeal. Notice is not in dispute.</div></li>
+          <li><span class="el-check">✓</span><div><strong>Order was clear enough to obey?</strong> Yes — if properly drafted with specific emissions levels and deadlines, Factory knew exactly what was required.</div></li>
+          <li><span class="el-check">✓</span><div><strong>Defendant violated the order?</strong> Yes — Factory installed nothing and emissions continue unchanged.</div></li>
+        </ul>
+        <div class="verdict vd-warn">All Threshold Requirements Met — Proceed to Civil / Criminal Analysis</div>
+      </div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge w">Critical Rule</span>
+        <span class="item-code">Collateral Bar</span>
+        <span class="item-name">Collateral Bar Rule — Factory's "We'll Appeal" Argument</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <div class="doorway" style="border-color:var(--w-color)">
+          <div class="doorway-label" style="color:var(--w-color)">Collateral Bar Rule — Write This on Every Contempt Question</div>
+          <p>A party must obey a court order while it remains in force — even if the party believes the order is wrong or unconstitutional. The proper procedure is to appeal, move to modify, or move to dissolve the order. Unilateral defiance is punishable as contempt regardless of the order's ultimate validity on appeal.</p>
+        </div>
+        <div class="application">
+          <div class="app-label">Application</div>
+          Factory's statement — "we'll fight the order on appeal, we think it was wrong" — is the textbook collateral bar violation. Factory cannot decide on its own authority that the order is incorrect and disregard it. The order is in force. Factory must comply while pursuing any appellate challenge. Factory's intent to appeal does not suspend its compliance obligation for even one day.
+        </div>
+        <div class="trap">
+          <div class="trap-label">⚠ Exam Trap — Collateral Bar vs. Constitutional Challenge</div>
+          <p>Students sometimes argue that if an order is unconstitutional, a party may defy it. Under the collateral bar rule, that is wrong. The only recognized exception is when an order is <em>transparently void</em> for want of jurisdiction — a narrow exception that does not apply to a colorable but allegedly incorrect emissions order. Always flag the collateral bar rule on contempt questions.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge l">Civil</span>
+        <span class="item-code">Coercive / Remedial</span>
+        <span class="item-name">Civil Contempt — Keys to the Jail</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <div class="rule-section">
+          <div class="rule-section-header"><span class="rs-code">Rule</span><span class="rs-title">Civil Contempt — Defined</span></div>
+          <div class="rule-section-body">Civil contempt serves coercive or remedial purposes: compel compliance or compensate plaintiff for ongoing harm. The defendant holds the "keys to the jail" — the sanction ends when defendant complies. Civil contempt cannot be imposed if defendant is genuinely unable to comply.</div>
+        </div>
+        <div class="application">
+          <div class="app-label">Application</div>
+          Escalating daily fines for each day Factory continues noncompliance, plus compensatory damages to Neighbor for ongoing harm since the order's deadline. The sanction is conditional — it ends when Factory installs the required equipment and brings emissions within permitted levels. Factory shows no inability to comply; only unwillingness. Civil contempt is squarely available.
+        </div>
+        <div class="verdict vd-l">Civil Contempt — Daily Coercive Fine + Compensatory Award; Terminates on Compliance</div>
+      </div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge d">Criminal</span>
+        <span class="item-code">Punitive / Fixed</span>
+        <span class="item-name">Criminal Contempt — Deliberate Defiance</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <div class="rule-section">
+          <div class="rule-section-header"><span class="rs-code">Rule</span><span class="rs-title">Criminal Contempt — Defined</span></div>
+          <div class="rule-section-body">Criminal contempt punishes past violations. The sanction is fixed — a specific fine or jail term. Retrospective. Future compliance does not undo criminal contempt. Defendant is entitled to criminal procedural protections including proof beyond a reasonable doubt.</div>
+        </div>
+        <div class="application">
+          <div class="app-label">Application</div>
+          Factory did not fail to comply through negligence — it openly announced its intent to defy while planning a future challenge. Deliberate, knowing defiance with express knowledge of the order supports criminal contempt for the period of willful noncompliance. The fixed sanction punishes that period regardless of what Factory does going forward.
+        </div>
+        <table>
+          <tr><th>Feature</th><th>Civil Contempt</th><th>Criminal Contempt</th></tr>
+          <tr><td>Purpose</td><td>Coerce compliance / compensate</td><td>Punish past violation</td></tr>
+          <tr><td>Sanction</td><td>Conditional — ends on compliance</td><td>Fixed fine or term</td></tr>
+          <tr><td>Direction</td><td>Future-looking</td><td>Backward-looking (retrospective)</td></tr>
+          <tr><td>Procedural rights</td><td>Civil standard</td><td>Criminal protections required</td></tr>
+          <tr><td>Quick test</td><td>Defendant holds "keys to jail"</td><td>Compliance does not undo sanction</td></tr>
+        </table>
+        <div class="verdict vd-d">Criminal Contempt Also Available — Deliberate Defiance; Fixed Sanction</div>
+      </div>
+    </div>
+
+    <div class="final-ruling">
+      <div class="fr-label">Contempt — Final Ruling</div>
+      <div class="fr-text">Factory is in civil contempt and likely criminal contempt of a valid court order. The collateral bar rule bars Factory's justification — it must comply while the order stands regardless of appellate plans. Civil contempt: escalating daily fines until installation of filtration and cessation of excess emissions. Criminal contempt: fixed sanction for the period of willful defiance. Neighbor also recovers compensatory damages for harm suffered since the order's compliance deadline.</div>
+      <div class="fr-badges">
+        <span class="fr-badge" style="background:#712B13;color:#F5C4B3;">Collateral Bar Violated</span>
+        <span class="fr-badge" style="background:#0C447C;color:#B5D4F4;">Civil: Daily Fine (Ends on Compliance)</span>
+        <span class="fr-badge" style="background:#533333;color:#F5C4B3;">Criminal: Fixed Sanction for Past Violation</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================
+     EPISODE 3: FRAUD / RESCISSION
+     ========================== -->
+<section class="episode" id="ep3">
+  <div class="episode-header">
+    <div class="ep-number">Episode 03 · Contract + Equity · Fraud, Rescission, Reformation, Constructive Trust</div>
+    <h2 class="ep-title">Investor v. Developer — The Fabricated Income</h2>
+    <p class="ep-subtitle">Fraud Tort · Rescission · Reformation · Constructive Trust · Election of Remedies</p>
+    <div class="ep-tags">
+      <span class="ep-tag fw-badge l">Fraud Tort</span>
+      <span class="ep-tag fw-badge e">Rescission</span>
+      <span class="ep-tag fw-badge e">Reformation</span>
+      <span class="ep-tag fw-badge e">Constructive Trust</span>
+    </div>
+  </div>
+
+  <div class="facts-box">
+    <div class="facts-label">The Facts</div>
+    Developer represents a commercial building generates $200,000/year in rental income. Investor contracts to buy for $2,000,000 and pays $500,000 down. After closing, Investor discovers the building actually generates $80,000/year — Developer fabricated the figures. Separately, the written contract contains an inspection waiver, but both parties orally agreed before signing that Investor would have a 30-day inspection period. Developer now enforces the written waiver. Developer has transferred $300,000 of the down payment to a third-party account in his wife's name.
+  </div>
+
+  <!-- Q8 -->
+  <div class="question" id="q8">
+    <div class="q-header">
+      <div class="q-number">Question 08</div>
+      <div class="q-framework">
+        <div class="fw-tab fw-l active">L</div>
+        <div class="fw-tab fw-r">R</div>
+        <div class="fw-tab fw-e">E</div>
+        <div class="fw-tab fw-d">D</div>
+      </div>
+      <div class="q-title">What legal damages does Investor recover for Developer's fraud?</div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge l">Legal</span>
+        <span class="item-code">Fraud Tort</span>
+        <span class="item-name">Fraudulent Misrepresentation — Five Elements + Damages</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <div class="rule-section">
+          <div class="rule-section-header"><span class="rs-code">Rule</span><span class="rs-title">Fraudulent Misrepresentation — Five Elements</span></div>
+          <div class="rule-section-body">
+            <ul class="element-list" style="margin:0">
+              <li><span class="el-num">①</span><div>A false statement of <strong>material fact</strong></div></li>
+              <li><span class="el-num">②</span><div><strong>Known to be false</strong> or made with reckless disregard for truth (scienter)</div></li>
+              <li><span class="el-num">③</span><div>Made with <strong>intent to induce reliance</strong></div></li>
+              <li><span class="el-num">④</span><div><strong>Justifiable reliance</strong> by plaintiff</div></li>
+              <li><span class="el-num">⑤</span><div>Resulting <strong>damages</strong></div></li>
+            </ul>
+          </div>
+        </div>
+        <div class="application">
+          <div class="app-label">Application</div>
+          <p>Developer fabricated income of $200,000/year when actual income was $80,000. This is a knowingly false statement of material fact — income is the primary valuation driver in commercial real estate (scienter established; fabrication = knowing falsity). Developer's intent was to sell at an inflated price (intent to induce). Investor's reliance on income figures in purchasing commercial property is justifiable — this is standard commercial due diligence. Damages are the difference between purchase price paid and actual building value.</p>
+        </div>
+        <div class="rule-section">
+          <div class="rule-section-header"><span class="rs-code">Damages</span><span class="rs-title">Measure + Punitive Availability</span></div>
+          <div class="rule-section-body">
+            <p><strong>Benefit of the bargain:</strong> Difference between actual value (building generating $80K/year) and represented value (building generating $200K/year), capitalized at market rate.</p>
+            <p><strong>Out-of-pocket:</strong> Excess of purchase price over actual value at time of sale.</p>
+            <p><strong>Punitive damages:</strong> Available because Developer's conduct was intentional fraud — an independent tort. Punitive damages are not available in a pure contract breach absent an independent tort. Here the fraud is the independent tort, unlocking punitive damages to punish and deter fraudulent commercial conduct.</p>
+          </div>
+        </div>
+        <div class="trap">
+          <div class="trap-label">⚠ Exam Trap — Punitive Damages: Contract vs. Tort</div>
+          <p>You cannot recover punitive damages for a pure breach of contract — even a willful one. Punitive damages require a separate tort: fraud, malice, or oppression. Here, Developer's fabrication of financial figures is an <em>independent fraud tort</em>, which unlocks punitive damages even though the underlying transaction is contractual. Identify the independent tort before claiming punitives.</p>
+        </div>
+        <div class="verdict vd-l">Fraud Tort: Benefit of Bargain + Out-of-Pocket + Punitive Damages Available</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q9 -->
+  <div class="question" id="q9">
+    <div class="q-header">
+      <div class="q-number">Question 09</div>
+      <div class="q-framework">
+        <div class="fw-tab fw-l">L</div>
+        <div class="fw-tab fw-r">R</div>
+        <div class="fw-tab fw-e active">E</div>
+        <div class="fw-tab fw-d">D</div>
+      </div>
+      <div class="q-title">Can Investor rescind the purchase agreement?</div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge e">Equity</span>
+        <span class="item-code">Contract Unwinding</span>
+        <span class="item-name">Rescission — Fraudulent Misrepresentation Ground</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <div class="rule-section">
+          <div class="rule-section-header"><span class="rs-code">Rule</span><span class="rs-title">Rescission — Defined</span></div>
+          <div class="rule-section-body">Rescission unwinds the contract and restores parties to the status quo ante. Grounds: mistake, misrepresentation/fraud, duress, undue influence, lack of capacity, failure of consideration, illegality. Rescission at law requires pre-suit restoration of benefits; rescission in equity requires only a court decree. Election of rescission forecloses general contract damages.</div>
+        </div>
+        <div class="application">
+          <div class="app-label">Application</div>
+          <p><strong>Ground: Fraudulent misrepresentation.</strong> Developer knowingly fabricated income figures central to the bargain. The misrepresentation was material — income is the primary driver of commercial real estate valuation. This is a classic rescission ground.</p>
+          <p><strong>In equity:</strong> Because Investor has already paid $500,000 and received the building, full pre-suit restoration is complex. Proceeding in equity, the court unwinds the transaction by decree: Investor returns the building; Developer returns $500,000 plus any documented improvement costs incurred in reliance.</p>
+        </div>
+        <div class="trap">
+          <div class="trap-label">⚠ Election of Remedies Trap — Critical</div>
+          <p>If Investor elects rescission, general contract expectation damages for the same transaction are <em>foreclosed</em>. Investor must choose: <strong>rescind</strong> (return building, recover $500K + reliance costs) OR <strong>affirm the contract</strong> and sue for fraud damages (keep building, recover the value differential). Calculate both routes and state which is superior — this is exactly what a professor wants to see. On these facts, if the building's actual value is substantially below $2M, rescission likely returns more.</p>
+        </div>
+        <div class="verdict vd-e">Rescission Available — Fraud Ground Satisfied; Court Decree Unwinds Transaction</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q10 -->
+  <div class="question" id="q10">
+    <div class="q-header">
+      <div class="q-number">Question 10</div>
+      <div class="q-framework">
+        <div class="fw-tab fw-l">L</div>
+        <div class="fw-tab fw-r">R</div>
+        <div class="fw-tab fw-e active">E</div>
+        <div class="fw-tab fw-d">D</div>
+      </div>
+      <div class="q-title">Can Investor reform the inspection waiver clause?</div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge e">Equity</span>
+        <span class="item-code">Writing Correction</span>
+        <span class="item-name">Reformation — Unilateral Mistake + Inequitable Conduct</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <div class="rule-section">
+          <div class="rule-section-header"><span class="rs-code">Rule</span><span class="rs-title">Reformation — Grounds and Standard</span></div>
+          <div class="rule-section-body">Reformation alters a written instrument to reflect the parties' actual agreement. Grounds: (1) mutual mistake; or (2) unilateral mistake coupled with fraud, inequitable conduct, or where the other party knew or should have known of the mistake. Standard: clear, positive, and convincing evidence.</div>
+        </div>
+        <div class="application">
+          <div class="app-label">Application</div>
+          <p>The oral pre-signing agreement gave Investor a 30-day inspection period. The written contract says Investor "waives all inspection rights." This is a unilateral mistake by Investor — Investor did not intend to sign away inspection rights.</p>
+          <p>Developer knew the written clause contradicted the oral agreement and is now enforcing it — the paradigm of inequitable conduct. Ground: unilateral mistake plus Developer's inequitable exploitation of a known drafting error.</p>
+          <p>Investor proves the true agreement by clear, positive, and convincing evidence: pre-signing negotiation testimony, any emails referencing the inspection period, prior drafts, or corroborating witnesses.</p>
+        </div>
+        <div class="rule-section">
+          <div class="rule-section-header"><span class="rs-code">Defense</span><span class="rs-title">Developer's Parol Evidence Argument — Why It Fails</span></div>
+          <div class="rule-section-body">Developer will argue the integrated written contract bars the oral inspection agreement under the parol evidence rule. However, the parol evidence rule does not bar evidence offered to establish fraud, to support rescission grounds, or to show that a writing fails to reflect the parties' actual agreement (for reformation). Evidence of the oral inspection agreement is admissible for reformation — it does not contradict the contract as a final expression; it corrects the writing to match what the parties actually agreed.</div>
+        </div>
+        <div class="verdict vd-e">Reformation Available — Unilateral Mistake + Inequitable Conduct; Clear and Convincing Standard</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q11 -->
+  <div class="question" id="q11">
+    <div class="q-header">
+      <div class="q-number">Question 11</div>
+      <div class="q-framework">
+        <div class="fw-tab fw-l">L</div>
+        <div class="fw-tab fw-r">R</div>
+        <div class="fw-tab fw-e active">E</div>
+        <div class="fw-tab fw-d">D</div>
+      </div>
+      <div class="q-title">Can Investor reach the $300,000 transferred to Developer's wife's account?</div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge e">Equity</span>
+        <span class="item-code">Specific Property</span>
+        <span class="item-name">Constructive Trust — Tracing + Gratuitous Transferee</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <div class="rule-section">
+          <div class="rule-section-header"><span class="rs-code">Rule</span><span class="rs-title">Constructive Trust — Elements</span></div>
+          <div class="rule-section-body">A constructive trust is imposed on specific property when: (1) unjust enrichment is tied to identifiable property; (2) plaintiff has a superior equitable interest; (3) the property can be traced. Defendant is treated as a constructive trustee holding the property for plaintiff's benefit. A bona fide purchaser (BFP) for value without notice cuts off the constructive trust. A gratuitous transferee (donee) does not.</div>
+        </div>
+        <div class="application">
+          <div class="app-label">Application</div>
+          <p><strong>Tracing:</strong> $300,000 of Investor's fraudulently obtained down payment is traceable into Developer's wife's account. Chain: Investor → Developer → Developer's wife. The transfer path is identifiable.</p>
+          <p><strong>Unjust enrichment:</strong> Developer's wife received $300,000 as a gratuitous transfer — a gift from Developer funded by fraud proceeds. Retention of those funds is unjust as against Investor.</p>
+          <p><strong>BFP analysis:</strong> A gratuitous transferee is not a bona fide purchaser for value. Developer's wife gave no consideration for the funds. A donee cannot claim BFP status and cannot cut off the constructive trust. The court treats her as constructive trustee holding $300,000 for Investor's benefit and orders turnover.</p>
+        </div>
+        <div class="trap">
+          <div class="trap-label">⚠ Constructive Trust vs. Equitable Lien — Know the Distinction</div>
+          <p>A <strong>constructive trust</strong> gives plaintiff ownership of the specific property — best when plaintiff wants the property or when it has appreciated. An <strong>equitable lien</strong> gives plaintiff a security interest — best when CT would produce a windfall or plaintiff needs priority over other creditors rather than ownership. On these facts Investor wants the $300,000 returned, making a constructive trust the correct remedy. If the account had other funds commingled beyond tracing, an equitable lien would be the fallback.</p>
+        </div>
+        <div class="verdict vd-e">Constructive Trust Imposed — $300K Traceable; Wife Is Donee, Not BFP; Turnover Ordered</div>
+      </div>
+    </div>
+
+    <div class="final-ruling">
+      <div class="fr-label">Episode 03 — Full Remedies Conclusion</div>
+      <div class="fr-text">Investor's optimal strategy: (1) Rescission on fraud grounds — return building, recover $500,000 down payment; OR, if Investor prefers to retain the building, fraud tort damages equal to the income differential capitalized into value loss, plus punitive damages. (2) Reformation of the inspection waiver clause to reflect the 30-day oral agreement; Developer's parol evidence objection fails for reformation purposes. (3) Constructive trust on $300,000 in wife's account — donee is not a BFP; turnover ordered. Equitable defenses (laches, unclean hands, undue hardship) do not bar any of these claims on these facts.</div>
+      <div class="fr-badges">
+        <span class="fr-badge" style="background:#3C3489;color:#CECBF6;">Rescission (if elected)</span>
+        <span class="fr-badge" style="background:#0C447C;color:#B5D4F4;">OR: Fraud Damages + Punitive</span>
+        <span class="fr-badge" style="background:#534AB7;color:#EEEDFE;">Reformation: Inspection Clause</span>
+        <span class="fr-badge" style="background:#3C3489;color:#CECBF6;">Constructive Trust: $300K</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================
+     EPISODE 4: DECLARATORY JUDGMENT
+     ========================== -->
+<section class="episode" id="ep4">
+  <div class="episode-header">
+    <div class="ep-number">Episode 04 · Contract · Rights Dispute Before Breach</div>
+    <h2 class="ep-title">Artist v. Gallery — The Online Sales Standoff</h2>
+    <p class="ep-subtitle">Declaratory Judgment · Actual Controversy · Collateral Source Rule · Loss of Enjoyment · Subrogation</p>
+    <div class="ep-tags">
+      <span class="ep-tag fw-badge e">Declaratory Judgment</span>
+      <span class="ep-tag fw-badge l">Collateral Source</span>
+      <span class="ep-tag fw-badge l">Loss of Enjoyment</span>
+      <span class="ep-tag fw-badge r">Subrogation</span>
+    </div>
+  </div>
+
+  <div class="facts-box">
+    <div class="facts-label">The Facts</div>
+    Artist and Gallery entered a representation agreement. Gallery claims the agreement gives it <em>exclusive</em> rights to sell Artist's paintings online. Artist disagrees — she believes the agreement covers only in-person gallery sales. Gallery has threatened to sue for breach if Artist sells through her own website. Artist wants a court ruling before she sells anything. Separately, Artist was injured in a car accident (unrelated tort) and can no longer paint for six months. Her health insurer paid $40,000 in medical bills. Artist recovered $80,000 from the at-fault driver. Artist's spouse claims he has lost her companionship and intimacy.
+  </div>
+
+  <!-- Q12 -->
+  <div class="question" id="q12">
+    <div class="q-header">
+      <div class="q-number">Question 12</div>
+      <div class="q-framework">
+        <div class="fw-tab fw-l">L</div>
+        <div class="fw-tab fw-r">R</div>
+        <div class="fw-tab fw-e active">E</div>
+        <div class="fw-tab fw-d">D</div>
+      </div>
+      <div class="q-title">Is declaratory judgment proper before Artist sells anything?</div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge e">Equity</span>
+        <span class="item-code">4 Requirements</span>
+        <span class="item-name">Declaratory Judgment — Actual Controversy Analysis</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <div class="rule-section">
+          <div class="rule-section-header"><span class="rs-code">Rule</span><span class="rs-title">Declaratory Judgment — Defined</span></div>
+          <div class="rule-section-body">Declaratory judgment determines the rights and duties of parties before coercive relief is necessary. It requires: (1) an actual controversy — not hypothetical; (2) adverse legal interests between the parties; (3) all necessary parties before the court; (4) an issue capable of final adjudication. It is not an advisory opinion. A declaratory judgment has the force and effect of a final judgment and preclusive effect as to matters actually decided.</div>
+        </div>
+        <ul class="element-list">
+          <li><span class="el-num">①</span><div><strong>Actual controversy.</strong> Gallery has threatened to sue if Artist sells online. The threat is present, direct, and specific. Artist must decide whether to sell — a real decision, not a hypothetical one. The controversy is live. ✓</div></li>
+          <li><span class="el-num">②</span><div><strong>Adverse legal interests.</strong> Gallery claims exclusive online rights. Artist claims those rights do not exist under the agreement. These are diametrically opposed interpretations of the same contract. Adverse interests are established. ✓</div></li>
+          <li><span class="el-num">③</span><div><strong>All necessary parties before the court.</strong> Artist and Gallery are the only parties to the representation agreement. Both are before the court. ✓</div></li>
+          <li><span class="el-num">④</span><div><strong>Capable of final adjudication.</strong> Contract interpretation is a question courts resolve routinely. The court can definitively determine whether the agreement covers online sales. The ruling will settle the parties' rights without speculation. ✓</div></li>
+        </ul>
+        <div class="trap">
+          <div class="trap-label">⚠ Exam Trap — Declaratory Judgment Is Not Advisory</div>
+          <p>An advisory opinion answers a hypothetical question with no real adverse parties and no real consequences. Here, Artist faces a concrete decision — sell or don't sell — with a live threat of litigation. The controversy is not hypothetical. The court is not being asked to render an academic opinion; it is being asked to settle a live dispute before irreparable harm occurs (Artist forgoing income, Gallery filing a premature suit). That is exactly what declaratory judgment is for.</p>
+        </div>
+        <div class="verdict vd-e">Declaratory Judgment Is Proper — All Four Requirements Satisfied</div>
+      </div>
+    </div>
+
+    <!-- Q13 -->
+    <div class="question" id="q13" style="margin-top:0">
+      <div class="q-header">
+        <div class="q-number">Question 13</div>
+        <div class="q-framework">
+          <div class="fw-tab fw-l">L</div>
+          <div class="fw-tab fw-r">R</div>
+          <div class="fw-tab fw-e active">E</div>
+          <div class="fw-tab fw-d">D</div>
+        </div>
+        <div class="q-title">Does Artist need any other coercive relief? What is the practical effect?</div>
+      </div>
+
+      <div class="analysis-item">
+        <div class="item-trigger" onclick="toggle(this)">
+          <span class="fw-badge e">Equity</span>
+          <span class="item-code">Practical Effect</span>
+          <span class="item-name">Declaratory Judgment vs. Coercive Relief — When Each Is Needed</span>
+          <span class="chevron">▼</span>
+        </div>
+        <div class="item-body">
+          <div class="rule-section">
+            <div class="rule-section-header"><span class="rs-code">Rule</span><span class="rs-title">Declaratory Judgment — Effect and Limits</span></div>
+            <div class="rule-section-body">A declaratory judgment settles the legal relationship between parties. It does not, by itself, compel or prohibit conduct. If a party violates the declaration, plaintiff must seek separate coercive relief (injunction, damages). A declaratory judgment has preclusive effect — the interpretation rendered is final as to matters actually decided and cannot be relitigated.</div>
+          </div>
+          <div class="application">
+            <div class="app-label">Application</div>
+            <p><strong>If court rules for Artist:</strong> Gallery has no exclusive online rights. Artist may sell through her website. The declaration is the relief — no additional coercive order is needed unless Gallery then interferes with Artist's online sales, at which point Artist has an injunction claim.</p>
+            <p><strong>If court rules for Gallery:</strong> Artist is bound by the exclusive clause. Artist cannot sell online without breach. The declaration tells both parties exactly where they stand.</p>
+            <p><strong>Is coercive relief needed now?</strong> No. Artist has not yet sold anything. No breach has occurred. No damages exist yet. Declaratory judgment provides complete present relief by telling Artist whether she can sell. If she sells and Gallery interferes post-declaration, coercive relief becomes available. Pre-breach, the declaration is sufficient.</p>
+          </div>
+          <div class="note">Declaratory judgment is the correct remedy precisely because it resolves the uncertainty before the parties incur the cost of a breach — on both sides. This is the doctrine working as intended.</div>
+          <div class="verdict vd-e">No Coercive Relief Needed Now — Declaration Resolves Present Uncertainty; Preclusive as to Contract Interpretation</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q14 — Collateral Source + Subrogation -->
+  <div class="question" id="q14">
+    <div class="q-header">
+      <div class="q-number">Question 14</div>
+      <div class="q-framework">
+        <div class="fw-tab fw-l active">L</div>
+        <div class="fw-tab fw-r active">R</div>
+        <div class="fw-tab fw-e">E</div>
+        <div class="fw-tab fw-d">D</div>
+      </div>
+      <div class="q-title">Artist's insurer paid $40,000. Does that reduce Artist's $80,000 tort judgment?</div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge l">Legal</span>
+        <span class="item-code">Collateral Source Rule</span>
+        <span class="item-name">Collateral Source Rule — Insurer's Payment Does Not Reduce the Judgment</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <div class="rule-section">
+          <div class="rule-section-header"><span class="rs-code">Rule</span><span class="rs-title">Collateral Source Rule — Defined</span></div>
+          <div class="rule-section-body">Under the collateral source rule, a tortfeasor may not reduce the damages owed to plaintiff because plaintiff received compensation from a source independent of the tortfeasor — such as insurance, workers' compensation, or charitable gifts. The defendant cannot benefit from the plaintiff's own foresight in procuring insurance. The full award is recoverable regardless of any collateral payments made to plaintiff.</div>
+        </div>
+        <div class="application">
+          <div class="app-label">Application</div>
+          The at-fault driver cannot argue: "Artist only suffered $40,000 in out-of-pocket loss because her insurer covered the rest — reduce my liability accordingly." The insurer's payment is a collateral source. The $80,000 judgment stands in full. The driver's liability is not diminished by coverage Artist paid for independently.
+        </div>
+        <div class="trap">
+          <div class="trap-label">⚠ Exam Trap — Collateral Source Does Not Mean Double Recovery for Plaintiff</div>
+          <p>Students sometimes say "plaintiff gets $80K AND keeps the $40K insurance payout — that's a windfall." That conflates two separate legal relationships. The collateral source rule governs the defendant's liability. Subrogation governs the insurer's right to recover from the defendant. These operate on separate tracks. Plaintiff does not pocket double recovery — the insurer recaptures its $40K through subrogation.</p>
+        </div>
+        <div class="verdict vd-l">Collateral Source Rule: $80K Judgment Stands in Full — Driver Cannot Reduce for Insurance Payment</div>
+      </div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge r">Subrogation</span>
+        <span class="item-code">Insurer's Right</span>
+        <span class="item-name">Subrogation — Insurer Steps Into Plaintiff's Shoes Against the Driver</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <div class="rule-section">
+          <div class="rule-section-header"><span class="rs-code">Rule</span><span class="rs-title">Subrogation — Defined</span></div>
+          <div class="rule-section-body">Subrogation is the right of a party who has paid a loss to step into the shoes of the injured party and pursue the responsible third party to recover what was paid. The collateral source (insurer, workers' comp carrier) does not lose the money it paid — it has a legal right to recover from the tortfeasor, either by joining the plaintiff's action and asserting a lien on the judgment, or by bringing a separate subrogation action. The insurer recovers as a creditor against the judgment or settlement proceeds.</div>
+        </div>
+        <div class="application">
+          <div class="app-label">Application</div>
+          <p>Artist's insurer paid $40,000 in medical bills. The insurer has a subrogation right against the at-fault driver for that $40,000. Mechanism: the insurer asserts a lien on Artist's $80,000 judgment. From the $80,000 recovered, $40,000 goes to reimburse the insurer (subrogation lien); $40,000 remains with Artist for non-medical damages (lost income, pain and suffering, loss of enjoyment, etc.).</p>
+          <p>The driver pays $80,000 total — not $120,000. The collateral source rule prevents a reduction; subrogation prevents a double recovery. These two doctrines work together to hold the driver fully liable while ensuring neither plaintiff nor insurer receives a windfall.</p>
+        </div>
+        <table>
+          <tr><th>Party</th><th>Collateral Source Rule</th><th>Subrogation</th></tr>
+          <tr><td><strong>Driver (tortfeasor)</strong></td><td>Cannot reduce judgment for insurance payment</td><td>Pays full $80K judgment</td></tr>
+          <tr><td><strong>Artist (plaintiff)</strong></td><td>Keeps full $80K judgment</td><td>Pays $40K lien to insurer from judgment; nets $40K</td></tr>
+          <tr><td><strong>Insurer</strong></td><td>Paid $40K — this does not reduce Driver's liability</td><td>Recovers $40K via lien on judgment; made whole</td></tr>
+        </table>
+        <div class="verdict vd-r">Subrogation: Insurer Recovers $40K via Lien on Judgment; No Windfall; Driver Pays Full $80K</div>
+      </div>
+    </div>
+
+    <div class="final-ruling">
+      <div class="fr-label">Collateral Source + Subrogation — The Complete Picture</div>
+      <div class="fr-text">The collateral source rule and subrogation are two sides of one principle: the tortfeasor bears full liability regardless of plaintiff's insurance; the insurer is made whole through its subrogation right. On the exam, analyze both together whenever a fact pattern mentions insurance, workers' comp, or third-party payments. Identify: (1) what the collateral source paid; (2) that it does not reduce the judgment; (3) that the insurer has a subrogation right to recover from the defendant.</div>
+      <div class="fr-badges">
+        <span class="fr-badge" style="background:#0C447C;color:#B5D4F4;">Full Judgment Stands (CSR)</span>
+        <span class="fr-badge" style="background:#085041;color:#9FE1CB;">Insurer Recovers via Subrogation Lien</span>
+        <span class="fr-badge" style="background:#3C3489;color:#CECBF6;">No Windfall for Plaintiff or Insurer</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q15 — Loss of Enjoyment Standalone -->
+  <div class="question" id="q15">
+    <div class="q-header">
+      <div class="q-number">Question 15</div>
+      <div class="q-framework">
+        <div class="fw-tab fw-l active">L</div>
+        <div class="fw-tab fw-r">R</div>
+        <div class="fw-tab fw-e">E</div>
+        <div class="fw-tab fw-d">D</div>
+      </div>
+      <div class="q-title">What general damages categories flow from Artist's six-month painting inability and spouse's claims?</div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge l">Legal</span>
+        <span class="item-code">General Damages</span>
+        <span class="item-name">Loss of Enjoyment of Life — Artist's Own Claim</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <div class="rule-section">
+          <div class="rule-section-header"><span class="rs-code">Rule</span><span class="rs-title">Loss of Enjoyment — Defined</span></div>
+          <div class="rule-section-body">Loss of enjoyment of life is the <em>injured plaintiff's own</em> compensatory damages for the diminution in quality of life caused by the defendant's tort. It compensates for the plaintiff's diminished capacity to engage in specific pre-injury life activities. It is a <strong>separate line item from pain and suffering</strong>. On the exam: analyze that the loss exists and is causally linked — do not calculate an amount.</div>
+        </div>
+        <div class="application">
+          <div class="app-label">Application — EPAFMR Inside the Certainty Limit</div>
+          <p>Artist cannot paint for six months. Painting is not merely her profession — it is her fundamental creative life activity. The loss is specific, documented, and directly caused by the tort injury. The EPAFMR factors ground the certainty requirement:</p>
+          <p><strong>Extent:</strong> Complete inability to paint for six months — total deprivation of the specific activity, not partial limitation.</p>
+          <p><strong>Prominence:</strong> Painting is central to Artist's identity, livelihood, and personal fulfillment — not a peripheral hobby.</p>
+          <p><strong>Age:</strong> A working artist in active career suffers greater loss of enjoyment than a retired artist — age and career stage are relevant to the scope of loss.</p>
+          <p><strong>Future medical / Restrictions:</strong> Any residual limitation after six months — stiffness, reduced fine motor control — would extend the loss of enjoyment analysis beyond the six-month acute period.</p>
+          <p><strong>Conclusion:</strong> Loss of enjoyment damages are available, satisfy the certainty requirement through the EPAFMR factors, and are <em>separate</em> from Artist's pain and suffering and her lost income (special damages).</p>
+        </div>
+        <div class="trap">
+          <div class="trap-label">⚠ Three-Way Distinction — Lock This In</div>
+          <p><strong>Pain and suffering:</strong> Artist's physical pain and emotional distress from the injury itself — separate.<br>
+          <strong>Loss of enjoyment:</strong> Artist's inability to engage in painting and other life activities — separate.<br>
+          <strong>Loss of consortium:</strong> Spouse's independent claim for loss of companionship, affection, and intimacy — separate cause of action, separate plaintiff. Do not collapse any of these into each other on the exam.</p>
+        </div>
+        <div class="verdict vd-l">Loss of Enjoyment Available — Specific, Causally Linked, EPAFMR Grounds Certainty; Separate from P&amp;S</div>
+      </div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge l">Legal</span>
+        <span class="item-code">Independent Action</span>
+        <span class="item-name">Loss of Consortium — Spouse's Separate Claim</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <div class="rule-section">
+          <div class="rule-section-header"><span class="rs-code">Rule</span><span class="rs-title">Loss of Consortium — Defined</span></div>
+          <div class="rule-section-body">Loss of consortium is an <em>independent tort action</em> brought by the spouse of an injured person for loss of love, affection, companionship, and sexual relations caused by the defendant's tortious conduct. The spouse is a separate plaintiff with a separate cause of action. The claim is <strong>derivative</strong>: if the primary plaintiff (Artist) fails on the merits, the consortium claim fails with it — there is no underlying tort without which the derivation collapses. The spouse must prove an independent injury caused by the defendant's tort.</div>
+        </div>
+        <div class="application">
+          <div class="app-label">Application</div>
+          Spouse claims loss of Artist's companionship and intimacy during the six-month recovery. The claim requires: (1) Artist's tort claim succeeds on the merits; (2) Spouse suffered actual loss of consortium elements (companionship, affection, sexual relations); (3) the loss is causally linked to the injury, not to other factors. If Artist recovers, spouse brings an independent action — not a tag-along item on Artist's complaint. If Artist's claim fails, spouse's claim is extinguished.
+        </div>
+        <div class="trap">
+          <div class="trap-label">⚠ Exam Trap — Consortium Is Not Artist's Claim</div>
+          <p>Loss of consortium is the <em>spouse's</em> independent action, not an element of Artist's damages. If the fact pattern says only Artist sued, the loss of consortium damages are not recoverable — the spouse failed to bring a separate claim. This is a grading point professors test by omitting the spouse from the plaintiff list and seeing if students try to include consortium in Artist's recovery.</p>
+        </div>
+        <div class="verdict vd-l">Loss of Consortium: Spouse's Independent Derivative Action; Survives Only If Artist Prevails on Merits</div>
+      </div>
+    </div>
+
+    <div class="final-ruling">
+      <div class="fr-label">Tort Damages Checklist — Complete</div>
+      <div class="fr-text">For any serious personal injury fact pattern, run all seven categories before concluding: (1) Compensatory special (medical bills, lost wages, property damage); (2) Compensatory general — pain and suffering; (3) Loss of enjoyment of life (separate; EPAFMR grounds certainty); (4) Loss of consortium (spouse's independent action; derivative); (5) Collateral source rule (insurer's payment does not reduce judgment); (6) Subrogation (insurer recovers via lien); (7) Punitive (malice, oppression, or fraud required; independent tort).</div>
+      <div class="fr-badges">
+        <span class="fr-badge" style="background:#0C447C;color:#B5D4F4;">P&amp;S (separate)</span>
+        <span class="fr-badge" style="background:#185FA5;color:#E6F1FB;">Loss of Enjoyment (separate)</span>
+        <span class="fr-badge" style="background:#0C447C;color:#B5D4F4;">Consortium (spouse's claim)</span>
+        <span class="fr-badge" style="background:#085041;color:#9FE1CB;">CSR + Subrogation</span>
+        <span class="fr-badge" style="background:#712B13;color:#F5C4B3;">Punitive if tort + malice</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================
+     EPISODE 5: SHELBY MUSTANG
+     ========================== -->
+<section class="episode" id="ep5">
+  <div class="episode-header">
+    <div class="ep-number">Episode 05 · Contract + Equity · The Hardest Combination Pattern</div>
+    <h2 class="ep-title">Buyer v. Owner v. Collector — The 1965 Shelby Mustang</h2>
+    <p class="ep-subtitle">SP + Constructive Trust + Disgorgement + Collector Had Notice</p>
+    <div class="ep-tags">
+      <span class="ep-tag fw-badge e">Specific Performance</span>
+      <span class="ep-tag fw-badge e">Constructive Trust</span>
+      <span class="ep-tag fw-badge r">Disgorgement</span>
+      <span class="ep-tag fw-badge w">Notice Cuts Off BFP</span>
+    </div>
+  </div>
+
+  <div class="facts-box">
+    <div class="facts-label">The Facts</div>
+    Owner contracts to sell a rare 1965 Shelby Mustang to Buyer for $120,000. Buyer pays a $20,000 deposit. Before delivery, Owner sells the car to Collector for $150,000. Collector knew about Buyer's existing contract when he purchased. Buyer sues both Owner and Collector. Buyer wants the car — or Owner's profit if the car cannot be recovered.
+  </div>
+
+  <!-- Q16 -->
+  <div class="question" id="q16">
+    <div class="q-header">
+      <div class="q-number">Question 16</div>
+      <div class="q-framework">
+        <div class="fw-tab fw-l active">L</div>
+        <div class="fw-tab fw-r active">R</div>
+        <div class="fw-tab fw-e">E</div>
+        <div class="fw-tab fw-d">D</div>
+      </div>
+      <div class="q-title">What legal and restitutionary remedies does Buyer have against Owner?</div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge l">Legal</span>
+        <span class="item-code">Expectation</span>
+        <span class="item-name">Expectation Damages — Market Value Differential</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <div class="application">
+          <div class="app-label">Application</div>
+          Buyer contracted for a Shelby Mustang at $120,000. Owner sold to Collector for $150,000 — establishing market value at time of breach. Expectation damages: $150,000 (market value) minus $120,000 (contract price) = $30,000 loss in value, plus return of the $20,000 deposit if not credited. Total legal damages: $50,000. Causation, foreseeability, certainty (established by the actual sale price), and mitigation (substitute vehicle may not be available — rarity limits) all satisfied.
+        </div>
+        <div class="verdict vd-l">Expectation: $30K Loss in Value + $20K Deposit Return = $50K Legal Damages</div>
+      </div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge r">Restitution</span>
+        <span class="item-code">Disgorgement</span>
+        <span class="item-name">Disgorgement of Owner's Profit — Unjust Enrichment</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <div class="rule-section">
+          <div class="rule-section-header"><span class="rs-code">Rule</span><span class="rs-title">Disgorgement — Restitutionary Measure</span></div>
+          <div class="rule-section-body">Where a party breaches a contract and profits from that breach, restitution may require disgorgement of the wrongful gain — the benefit defendant obtained by breaching rather than performing. Disgorgement may exceed expectation damages where the breaching party's profit exceeds the non-breaching party's loss. Courts award disgorgement when the breaching party is unjustly enriched by the breach and retaining the profit would undermine contractual integrity.</div>
+        </div>
+        <div class="application">
+          <div class="app-label">Application</div>
+          <p>Owner's profit from breach: $150,000 received from Collector minus $120,000 contract price Buyer would have paid = $30,000 gain from breach. Buyer's expectation loss is also $30,000. Here disgorgement and expectation coincide — but the disgorgement framing matters because it prevents Owner from treating breach as a profitable business decision.</p>
+          <p><strong>Can Buyer recover both?</strong> No — Buyer cannot recover both expectation damages and full disgorgement for the same loss. Buyer elects the superior measure. If disgorgement were larger than expectation (e.g., Owner sold for $200,000), Buyer would elect disgorgement as the greater recovery. Here they are equal — either framing reaches the same number, but disgorgement reinforces that Owner cannot profit from deliberate breach.</p>
+        </div>
+        <div class="note">Return of the $20,000 deposit is a separate restitution claim that is available regardless of which damages measure Buyer elects. Owner cannot retain the deposit after breaching.</div>
+        <div class="verdict vd-r">Disgorgement Available — $30K Wrongful Profit; Return of $20K Deposit Independent of Election</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q17 -->
+  <div class="question" id="q17">
+    <div class="q-header">
+      <div class="q-number">Question 17</div>
+      <div class="q-framework">
+        <div class="fw-tab fw-l">L</div>
+        <div class="fw-tab fw-r">R</div>
+        <div class="fw-tab fw-e active">E</div>
+        <div class="fw-tab fw-d">D</div>
+      </div>
+      <div class="q-title">Can Buyer recover the car itself — from Owner or Collector?</div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge e">Doorway</span>
+        <span class="item-code">Rare Goods</span>
+        <span class="item-name">Equitable Doorway — Rare Vehicle Is Unique</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <div class="doorway">
+          <div class="doorway-label">Write This Before Every Equitable Remedy</div>
+          <p>Legal damages are inadequate when the subject matter is unique. A 1965 Shelby Mustang is a rare, historically significant vehicle with market value, collector desirability, and individual identity that a money judgment cannot replicate. The car is not a commodity with fungible substitutes. Equitable doorway is open.</p>
+        </div>
+        <div class="verdict vd-e">Equitable Doorway Open — Rare 1965 Shelby Mustang Is Unique; Money Damages Inadequate</div>
+      </div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge e">Equity</span>
+        <span class="item-code">Against Owner</span>
+        <span class="item-name">Specific Performance Against Owner — Already Sold; Feasibility Issue</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <div class="application">
+          <div class="app-label">Application</div>
+          Owner no longer has the car — Owner transferred title to Collector. Specific performance requires feasible enforcement. Owner cannot convey what Owner no longer possesses. Specific performance against Owner is <strong>not feasible</strong> at this stage. Buyer's equity claim must run against Collector, not Owner, for the car itself. Against Owner, Buyer falls back to expectation damages and disgorgement.
+        </div>
+        <div class="trap">
+          <div class="trap-label">⚠ Exam Trap — Feasibility After Transfer</div>
+          <p>Specific performance fails against a transferor who no longer holds title. Always check feasibility after a subsequent sale. The equity claim for the specific property must follow the property — it runs against whoever holds it, subject to the BFP analysis below.</p>
+        </div>
+        <div class="verdict vd-warn">SP Against Owner: Not Feasible — Title Already Transferred; Claim Falls Back to Damages + Disgorgement</div>
+      </div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge e">Equity</span>
+        <span class="item-code">Against Collector</span>
+        <span class="item-name">Constructive Trust Against Collector — Notice Defeats BFP Status</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <div class="rule-section">
+          <div class="rule-section-header"><span class="rs-code">Rule</span><span class="rs-title">Constructive Trust + BFP Analysis</span></div>
+          <div class="rule-section-body">A constructive trust is imposed on specific property when: (1) unjust enrichment tied to identifiable property; (2) plaintiff has a superior equitable interest; (3) property can be traced. A bona fide purchaser (BFP) for value <em>without notice</em> cuts off the constructive trust. A purchaser with <em>actual notice</em> of plaintiff's prior rights is not a BFP and does not defeat the trust.</div>
+        </div>
+        <ul class="element-list">
+          <li><span class="el-num">①</span><div><strong>Unjust enrichment tied to identifiable property.</strong> Collector holds the specific Shelby Mustang that Buyer contracted for. The car is identifiable — not cash proceeds or commingled funds. ✓</div></li>
+          <li><span class="el-num">②</span><div><strong>Buyer has a superior equitable interest.</strong> Buyer had a valid, enforceable contract for the car before Collector purchased. Buyer's equitable interest attached at the time of the contract. ✓</div></li>
+          <li><span class="el-num">③</span><div><strong>Property is traceable.</strong> The car itself is in Collector's possession. No tracing problem — Buyer is not chasing proceeds or substitute property. ✓</div></li>
+          <li><span class="el-num">④</span><div><strong>Collector is not a BFP — actual notice.</strong> Collector knew of Buyer's existing contract when purchasing from Owner. A purchaser with actual notice of a prior equitable interest takes subject to that interest. Collector cannot invoke BFP protection. ✓ (for Buyer)</div></li>
+        </ul>
+        <div class="application">
+          <div class="app-label">Application</div>
+          The constructive trust is imposed on the Shelby Mustang in Collector's hands. Collector is treated as constructive trustee holding the car for Buyer's benefit. Court orders Collector to transfer the car to Buyer upon tender of the contract price ($100,000 remaining after crediting the $20,000 deposit). Collector's remedy is an action for indemnification against Owner for selling property subject to Buyer's prior equitable interest.
+        </div>
+        <div class="trap">
+          <div class="trap-label">⚠ Exam Trap — Notice Is Everything in BFP Analysis</div>
+          <p>The entire constructive trust analysis against a third-party purchaser turns on one question: did the purchaser have notice? Actual notice (as here) defeats BFP status entirely. Constructive notice (where a purchaser should have known of the prior interest) also defeats BFP status. Only a purchaser with no actual or constructive notice, who paid value, qualifies as a BFP who cuts off the constructive trust. If Collector had no notice — different result entirely.</p>
+        </div>
+        <div class="verdict vd-e">Constructive Trust Against Collector — Not a BFP (Actual Notice); Car Held in Trust for Buyer</div>
+      </div>
+    </div>
+
+    <div class="analysis-item">
+      <div class="item-trigger" onclick="toggle(this)">
+        <span class="fw-badge d">Defenses</span>
+        <span class="item-code">Both Defendants</span>
+        <span class="item-name">Equitable Defenses — Owner and Collector</span>
+        <span class="chevron">▼</span>
+      </div>
+      <div class="item-body">
+        <table>
+          <tr><th>Defense</th><th>Owner's Argument</th><th>Collector's Argument</th><th>Result</th></tr>
+          <tr><td><strong>Adequate legal remedy</strong></td><td>Buyer has money damages — no need for equity</td><td>Same</td><td>Fails. Rarity makes damages inadequate. Car is unique.</td></tr>
+          <tr><td><strong>Laches</strong></td><td>No delay alleged on these facts</td><td>No delay</td><td>Fails.</td></tr>
+          <tr><td><strong>Unclean hands</strong></td><td>No Buyer misconduct</td><td>No Buyer misconduct</td><td>Fails.</td></tr>
+          <tr><td><strong>Undue hardship</strong></td><td>Owner made a profitable sale</td><td>Collector paid full price</td><td>Collector's argument is stronger — paid $150K — but Collector's hardship is a consequence of purchasing with notice of a prior right. Equity is not sympathetic. Fails.</td></tr>
+          <tr><td><strong>BFP (Collector only)</strong></td><td>N/A</td><td>Paid value for the car</td><td>Fails — actual notice defeats BFP. Value paid is necessary but not sufficient.</td></tr>
+        </table>
+        <div class="verdict vd-d">All Equitable Defenses Fail Against Both Defendants</div>
+      </div>
+    </div>
+
+    <div class="final-ruling">
+      <div class="fr-label">Shelby Mustang — Full Remedies Conclusion</div>
+      <div class="fr-text">Buyer's optimal strategy: (1) Constructive trust over the car in Collector's hands — Collector had actual notice, is not a BFP, and holds the car as constructive trustee for Buyer. Court orders transfer upon tender of remaining $100,000 contract price. (2) If constructive trust is denied or car is unavailable, Buyer recovers expectation damages ($30K value differential + $20K deposit) against Owner, or disgorgement of Owner's $30K profit — elect the superior measure. Deposit return is independent of the election. All equitable defenses fail. The notice question is the entire case on the Collector issue.</div>
+      <div class="fr-badges">
+        <span class="fr-badge" style="background:#3C3489;color:#CECBF6;">Constructive Trust: Car from Collector</span>
+        <span class="fr-badge" style="background:#712B13;color:#F5C4B3;">Notice = Not BFP</span>
+        <span class="fr-badge" style="background:#085041;color:#9FE1CB;">Alt: Disgorgement $30K + Deposit $20K</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================
+     MASTER RULE INDEX
+     ========================== -->
+<section class="rule-index" id="rules">
+  <h2>Master Rule Index</h2>
+  <p class="ri-sub">Memorize these cold — the rule blocks you recite on the exam.</p>
+  <div class="rule-grid">
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--l-color)">Legal — Default</div>
+      <div class="rc-title">Damages — The Default Remedy</div>
+      <div class="rc-body">Legal damages are the default remedy in American law. Purpose: place plaintiff, as nearly as possible, in the position plaintiff would have occupied but for the wrong, while balancing defendant's rights.</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--l-color)">Contract</div>
+      <div class="rc-title">Expectation Damages</div>
+      <div class="rc-body">Put plaintiff where performance would have left them. Formula: Loss in Value + Consequential + Incidental − Costs Avoided − Loss Avoided. Limits: causation, foreseeability, certainty, mitigation.</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--l-color)">Contract</div>
+      <div class="rc-title">Reliance Damages</div>
+      <div class="rc-body">Restore plaintiff to pre-contract position. Out-of-pocket expenditures made in reasonable reliance on the contract. Cannot double-recover with full expectation for the same loss.</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--l-color)">Contract</div>
+      <div class="rc-title">Liquidated Damages</div>
+      <div class="rc-body">Enforceable if: (1) damages difficult to estimate at formation, and (2) amount is a reasonable forecast of harm. If the provision is a penalty — damages grossly disproportionate to actual harm — it is unenforceable.</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--l-color)">Tort — EPAFMR</div>
+      <div class="rc-title">EPAFMR Damages Checklist</div>
+      <div class="rc-body">Extent · Prominence · Age · Future medical · Medical restrictions · Restrictions on life activities. Deploy inside the four limits (causation, foreseeability, certainty, mitigation). Not a standalone heading — grounds the analysis in provable fact.</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--l-color)">Tort — General</div>
+      <div class="rc-title">Loss of Enjoyment of Life</div>
+      <div class="rc-body">Plaintiff's own diminished capacity to engage in specific life activities (gardening, running with children, using property). Separate line item from pain and suffering. Analyze its existence — do not calculate an amount on the exam.</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--l-color)">Tort — Spouse</div>
+      <div class="rc-title">Loss of Consortium</div>
+      <div class="rc-body">Independent tort action by spouse for loss of love, affection, companionship, and sexual relations. Derivative: spouse's claim fails if primary plaintiff fails on the merits. Plaintiff-spouse must prove independent injury caused by defendant's tort.</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--l-color)">Tort — Collateral</div>
+      <div class="rc-title">Collateral Source Rule + Subrogation</div>
+      <div class="rc-body">Collateral source rule: defendant cannot reduce damages because plaintiff received insurance or workers' comp. Subrogation: the insurer (collateral source) has an independent legal right to recover from defendant what it paid — stepping into plaintiff's shoes.</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--r-color)">Restitution</div>
+      <div class="rc-title">Unjust Enrichment</div>
+      <div class="rc-body">Three questions: (1) Did defendant receive a benefit? (2) Was retention unjust? (3) Measure: value to defendant, cost to plaintiff, or market value. Does not require an underlying contract.</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--e-color)">Equitable Doorway</div>
+      <div class="rc-title">Inadequate Legal Remedy</div>
+      <div class="rc-body">Write this before every equitable remedy. Equity requires that the legal remedy be inadequate — not complete, prompt, certain, and efficient. Opens when: subject is unique, harm is recurring and requires multiplicity of suits, or money cannot substitute for specific performance needed.</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--e-color)">Specific Performance</div>
+      <div class="rc-title">Specific Performance — 6 Elements</div>
+      <div class="rc-body">(1) Valid contract with definite terms; (2) Inadequate legal remedy (usually uniqueness); (3) Feasible enforcement; (4) Mutuality of performance or remedy; (5) Plaintiff's conditions satisfied; (6) No equitable defenses. Land = unique. Personal services = generally no SP (supervision + involuntary servitude).</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--e-color)">Injunction</div>
+      <div class="rc-title">Preliminary Injunction — 4 Factors</div>
+      <div class="rc-body">Likelihood of success on merits; no adequate legal remedy / irreparable harm; balance of hardships favors plaintiff; public interest supports relief. Sliding scale: stronger likelihood → less balance of hardships required. Irreparable harm is never waived.</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--e-color)">Injunction</div>
+      <div class="rc-title">Permanent Injunction — 5 Factors</div>
+      <div class="rc-body">Inadequate legal remedy; protectable property/legal interest; feasible enforcement; balance of hardships; no equitable defenses. Must be clear, precise, tailored to the specific wrong. Cannot merely say "obey the law."</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--e-color)">Rescission</div>
+      <div class="rc-title">Rescission — Grounds + Election</div>
+      <div class="rc-body">Unwinds contract; restores status quo ante. Grounds: mistake, misrepresentation/fraud, duress, undue influence, lack of capacity, failure of consideration, illegality. Election forecloses general contract damages. At law: pre-suit restoration required. In equity: court decree only.</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--e-color)">Reformation</div>
+      <div class="rc-title">Reformation — Grounds + Standard</div>
+      <div class="rc-body">Corrects writing to reflect actual agreement. Grounds: mutual mistake; or unilateral mistake + inequitable conduct / other party knew or should have known. Standard: clear, positive, and convincing evidence. Parol evidence rule does not bar reformation evidence.</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--e-color)">Constructive Trust</div>
+      <div class="rc-title">Constructive Trust vs. Equitable Lien</div>
+      <div class="rc-body">CT: ownership of specific traceable property; best when plaintiff wants the property or it has appreciated; BFP for value without notice cuts it off; donee does not. Equitable lien: security interest only; best for creditor priority. Tracing required for both.</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--d-color)">Equitable Defenses</div>
+      <div class="rc-title">5 Equitable Defenses</div>
+      <div class="rc-body">Laches (unreasonable delay + prejudice); Unclean hands (plaintiff misconduct related to equity sought); Undue hardship; Fraud/mistake (in contract); Inadequate consideration (SP only). These deny equitable relief — not legal liability. Plaintiff may still recover damages.</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--w-color)">Contempt</div>
+      <div class="rc-title">Civil vs. Criminal Contempt</div>
+      <div class="rc-body">Civil: coercive/remedial; conditional; ends on compliance; defendant holds "keys to jail"; cannot impose if defendant unable to comply. Criminal: punitive; fixed; retrospective; compliance does not undo it; criminal procedural protections apply. Quick test: can defendant comply their way out? Civil = yes. Criminal = no.</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--w-color)">Contempt</div>
+      <div class="rc-title">Collateral Bar Rule</div>
+      <div class="rc-body">A party must obey a court order while it is in force — even if the order is believed to be wrong or unconstitutional. Challenge by appeal, motion to modify, or motion to dissolve. Unilateral defiance is contemptible regardless of the order's ultimate validity. Exception: transparently void order for want of jurisdiction only.</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--l-color)">Tort — Key Rule</div>
+      <div class="rc-title">Collateral Source Rule</div>
+      <div class="rc-body">A tortfeasor cannot reduce plaintiff's damages because plaintiff received compensation from a source independent of the tortfeasor (insurance, workers' comp, charity). Defendant's liability is not diminished by plaintiff's foresight in obtaining coverage. The full judgment stands regardless of collateral payments made to plaintiff.</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--r-color)">Restitution</div>
+      <div class="rc-title">Subrogation</div>
+      <div class="rc-body">The party who paid plaintiff's loss steps into plaintiff's shoes and has an independent right to recover from the tortfeasor. The insurer asserts a lien on the judgment or brings a separate subrogation action. Plaintiff does not pocket double recovery — the insurer is made whole through subrogation. CSR and subrogation always analyzed together.</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--l-color)">Tort — General Damages</div>
+      <div class="rc-title">Loss of Enjoyment of Life</div>
+      <div class="rc-body">Plaintiff's own diminished capacity to engage in specific pre-injury life activities. Separate line item from pain and suffering — not the same thing. On the exam: analyze that the loss exists and is causally linked — do not calculate an amount. Deploy EPAFMR inside the certainty limit to ground the analysis in provable fact.</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--l-color)">Tort — Spouse</div>
+      <div class="rc-title">Loss of Consortium</div>
+      <div class="rc-body">Independent tort action by spouse for loss of love, affection, companionship, and sexual relations. Derivative: if primary plaintiff fails on merits, consortium claim fails with it. Spouse is a separate plaintiff with a separate cause of action — not an element of the injured party's own damages. Fails to appear on plaintiff list = not recoverable.</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--e-color)">Equity</div>
+      <div class="rc-title">Declaratory Judgment</div>
+      <div class="rc-body">Determines rights and duties before coercive relief is necessary. Requires: actual controversy (not hypothetical); adverse legal interests; all necessary parties; issue capable of final adjudication. Not an advisory opinion. Has the force and preclusive effect of a final judgment as to matters actually decided.</div>
+    </div>
+
+    <div class="rule-card">
+      <div class="rc-label" style="color:var(--r-color)">Restitution</div>
+      <div class="rc-title">Disgorgement of Profits</div>
+      <div class="rc-body">Where a party breaches and profits from the breach, restitution may require disgorgement of the wrongful gain — the benefit obtained by breaching rather than performing. Disgorgement may exceed expectation damages. Plaintiff elects the superior measure — cannot double-recover both expectation and full disgorgement for the same transaction.</div>
+    </div>
+
+  </div>
+</section>
+
+</div>
+
+<script>
+function toggle(trigger){
+  const body=trigger.nextElementSibling;
+  const isOpen=trigger.classList.contains('open');
+  trigger.classList.toggle('open',!isOpen);
+  body.classList.toggle('open',!isOpen);
+}
+document.querySelectorAll('.question').forEach(q=>{
+  const first=q.querySelector('.item-trigger');
+  if(first){first.classList.add('open');first.nextElementSibling.classList.add('open')}
+});
+</script>
+</body>
+</html>
